@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="CityHood">
+  <path fill="#4e6af0" d="M64 4C37 4 16 25 16 52c0 17 9 30 22 41 9 8 26 31 26 31s17-23 26-31c13-11 22-24 22-41C112 25 91 4 64 4z"/>
+  <path fill="#fff" d="M30 62l14-12 14 12v18H30zM60 80V30h20v50zM82 80V48h16v32z"/>
+  <path fill="#4e6af0" d="M40 66h8v14h-8zM65 37h4v6h-4zM72 37h4v6h-4zM65 49h4v6h-4zM72 49h4v6h-4zM65 61h4v6h-4zM72 61h4v6h-4zM87 55h6v6h-6zM87 67h6v6h-6z"/>
+</svg>
